@@ -117,10 +117,19 @@ I'm Adham Zarif from Dhaka<br>
 
 <br>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adhamzarif&show_icons=true&include_all_commits=true&theme=dracula&hide_border=false" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adhamzarif&layout=compact&langs_count=5&card_width=320&theme=dracula&hide_border=false" height="150" alt="languages graph" />
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adhamzarif/adhamzarif/main/profile-summary-card-output/radical/0-profile-details.svg" width="70%" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adhamzarif/adhamzarif/main/profile-summary-card-output/radical/1-repos-per-language.svg" width="40%" alt="Top languages by repo" />
+  <img src="https://raw.githubusercontent.com/adhamzarif/adhamzarif/main/profile-summary-card-output/radical/2-most-commit-language.svg" width="40%" alt="Top languages by commit" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adhamzarif/adhamzarif/main/profile-summary-card-output/radical/3-stats.svg" width="40%" alt="Stats" />
+  <img src="https://raw.githubusercontent.com/adhamzarif/adhamzarif/main/profile-summary-card-output/radical/4-productive-time.svg" width="40%" alt="Commits by hour" />
+</p>
 
 <br>
 
